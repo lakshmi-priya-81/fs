@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Services</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Segoe UI',sans-serif;
+}
+
+body{
+background:linear-gradient(135deg,#FFF5E4,#FFE5EC,#F3E8FF);
+min-height:100vh;
+}
+
+nav{
+background:linear-gradient(90deg,#6A11CB,#FF4E8A,#FF8C42);
+padding:18px;
+text-align:center;
+box-shadow:0 5px 15px rgba(0,0,0,0.2);
+}
+
+nav a{
+color:white;
+margin:15px;
+text-decoration:none;
+font-size:18px;
+font-weight:bold;
+transition:0.3s;
+}
+
+nav a:hover{
+color:#FFE066;
+}
+
+.container{
+padding:40px;
+}
+
+.main-title{
+text-align:center;
+font-size:42px;
+color:#6A11CB;
+margin-bottom:35px;
+}
+
+.service-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+gap:25px;
+margin-bottom:50px;
+}
+
+.service-card{
+background:white;
+padding:30px;
+border-radius:25px;
+text-align:center;
+box-shadow:0 10px 25px rgba(0,0,0,0.15);
+transition:0.4s;
+}
+
+.service-card:hover{
+transform:translateY(-10px);
+}
+
+.icon{
+font-size:50px;
+margin-bottom:15px;
+}
+
+.service-card h3{
+color:#6A11CB;
+margin-bottom:12px;
+font-size:22px;
+}
+
+.service-card p{
+color:#555;
+font-size:16px;
+line-height:1.6;
+}
+
+.module-title{
+text-align:center;
+font-size:36px;
+color:#FF4E8A;
+margin-bottom:25px;
+}
+
+table{
+width:100%;
+border-collapse:collapse;
+background:white;
+border-radius:20px;
+overflow:hidden;
+box-shadow:0 10px 25px rgba(0,0,0,0.15);
+}
+
+th{
+background:linear-gradient(90deg,#6A11CB,#FF4E8A);
+color:white;
+padding:16px;
+font-size:18px;
+}
+
+td{
+padding:15px;
+text-align:center;
+font-size:17px;
+}
+
+tr:nth-child(even){
+background:#FFF5F8;
+}
+
+tr:hover{
+background:#FFE8F0;
+}
+
+footer{
+background:linear-gradient(90deg,#6A11CB,#FF4E8A,#FF8C42);
+color:white;
+text-align:center;
+padding:20px;
+margin-top:40px;
+font-size:18px;
+}
+
+</style>
+</head>
+
+<body>
+
+<nav>
+<a href="index.html">🏠 Home</a>
+<a href="services.html">🩺 Services</a>
+<a href="about.html">ℹ️ About</a>
+<a href="registration.html">📝 Registration</a>
+<a href="contact.html">📞 Contact</a>
+</nav>
+
+<div class="container">
+
+<h1 class="main-title">🩺 Our Laboratory Services</h1>
+
+<div class="service-grid">
+
+<div class="service-card">
+<div class="icon">🩸</div>
+<h3>Blood Test Booking</h3>
+<p>Comprehensive blood testing services with accurate diagnostic reports.</p>
+</div>
+
+<div class="service-card">
+
+<h3>Diabetes Screening</h3>
+<p>Monitor and evaluate blood glucose levels for better health management.</p>
+</div>
+
+<div class="service-card">
+
+<h3>Thyroid Profile Testing</h3>
+<p>Complete thyroid analysis to assess hormonal balance and health.</p>
+</div>
+
+<div class="service-card">
+<div class="icon">🧫</div>
+<h3>Liver Function Test</h3>
+<p>Advanced diagnostic testing to evaluate liver performance.</p>
+</div>
+
+<div class="service-card">
+<div class="icon">💧</div>
+<h3>Kidney Function Test</h3>
+<p>Detailed assessment of kidney health and filtration efficiency.</p>
+</div>
+
+<div class="service-card">
+<div class="icon">☀️</div>
+<h3>Vitamin Deficiency Testing</h3>
+<p>Identify nutritional deficiencies and maintain optimal wellness.</p>
+</div>
+
+<div class="service-card">
+<div class="icon">🦠</div>
+<h3>COVID & Viral Screening</h3>
+<p>Reliable testing and diagnosis for viral infections.</p>
+</div>
+
+<div class="service-card">
+<div class="icon">🏥</div>
+<h3>Health Checkup Packages</h3>
+<p>Affordable preventive healthcare packages for complete wellness.</p>
+</div>
+
+<div class="service-card">
+<div class="icon">🚑</div>
+<h3>Home Sample Collection</h3>
+<p>Convenient doorstep sample collection by trained professionals.</p>
+</div>
+
+<div class="service-card">
+<div class="icon">📄</div>
+<h3>Online Report Access</h3>
+<p>Secure digital reports accessible anytime and anywhere.</p>
+</div>
+
+</div>
+
+<h2 class="module-title">⚙️ Application Modules</h2>
+
+<table>
+
+<tr>
+<th>Module ID</th>
+<th>Module Name</th>
+<th>Description</th>
+</tr>
+
+<tr>
+<td>M101</td>
+<td>👤 User Registration</td>
+<td>Create patient accounts</td>
+</tr>
+
+<tr>
+<td>M102</td>
+<td>🩺 Test Booking</td>
+<td>Book laboratory tests online</td>
+</tr>
+
+<tr>
+<td>M103</td>
+<td>💳 Payment Module</td>
+<td>Secure online payments</td>
+</tr>
+
+<tr>
+<td>M104</td>
+<td>📄 Report Management</td>
+<td>View and download reports</td>
+</tr>
+
+<tr>
+<td>M105</td>
+<td>🔔 Notification System</td>
+<td>SMS and Email Alerts</td>
+</tr>
+
+</table>
+
+</div>
+
+<footer>
+© 2026 Laboratory Test Booking System |
+Designed by Shree Lakshmi Priya A
+</footer>
+
+</body>
+</html>

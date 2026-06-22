@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Patient Registration</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Segoe UI',sans-serif;
+}
+
+body{
+background:linear-gradient(135deg,#FFF5E4,#FFE5EC,#F3E8FF);
+min-height:100vh;
+}
+
+nav{
+background:linear-gradient(90deg,#6A11CB,#FF4E8A,#FF8C42);
+padding:18px;
+text-align:center;
+box-shadow:0 5px 15px rgba(0,0,0,0.2);
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin:15px;
+font-size:18px;
+font-weight:bold;
+transition:0.3s;
+}
+
+nav a:hover{
+color:#FFE066;
+}
+
+.container{
+padding:50px 20px;
+}
+
+.page-title{
+text-align:center;
+font-size:45px;
+color:#6A11CB;
+margin-bottom:10px;
+}
+
+.subtitle{
+text-align:center;
+font-size:18px;
+color:#555;
+margin-bottom:35px;
+}
+
+.form-container{
+max-width:800px;
+margin:auto;
+background:white;
+padding:40px;
+border-radius:25px;
+box-shadow:0 12px 30px rgba(0,0,0,0.15);
+}
+
+.form-header{
+text-align:center;
+margin-bottom:25px;
+}
+
+.form-header h2{
+color:#FF4E8A;
+font-size:30px;
+}
+
+.form-header p{
+color:#666;
+margin-top:10px;
+}
+
+label{
+display:block;
+margin-bottom:8px;
+font-weight:bold;
+color:#6A11CB;
+font-size:17px;
+}
+
+input,
+select,
+textarea{
+width:100%;
+padding:15px;
+margin-bottom:20px;
+border:2px solid #e0d7ff;
+border-radius:12px;
+font-size:16px;
+outline:none;
+transition:0.3s;
+}
+
+input:focus,
+select:focus,
+textarea:focus{
+border-color:#FF4E8A;
+box-shadow:0 0 12px rgba(255,78,138,0.3);
+}
+
+textarea{
+resize:none;
+}
+
+.button-group{
+text-align:center;
+margin-top:20px;
+}
+
+button{
+padding:14px 35px;
+border:none;
+border-radius:12px;
+font-size:17px;
+font-weight:bold;
+cursor:pointer;
+margin:10px;
+transition:0.3s;
+color:white;
+}
+
+.submit-btn{
+background:linear-gradient(90deg,#FF4E8A,#FF8C42);
+}
+
+.reset-btn{
+background:linear-gradient(90deg,#6A11CB,#8B5CF6);
+}
+
+button:hover{
+transform:translateY(-4px);
+}
+
+.info-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:20px;
+margin-top:40px;
+}
+
+.info-card{
+background:white;
+padding:25px;
+border-radius:20px;
+text-align:center;
+box-shadow:0 8px 20px rgba(0,0,0,0.12);
+transition:0.4s;
+}
+
+.info-card:hover{
+transform:translateY(-8px);
+}
+
+.icon{
+font-size:40px;
+margin-bottom:10px;
+}
+
+.info-card h3{
+color:#FF4E8A;
+margin-bottom:10px;
+}
+
+.info-card p{
+color:#555;
+}
+
+footer{
+background:linear-gradient(90deg,#6A11CB,#FF4E8A,#FF8C42);
+color:white;
+text-align:center;
+padding:20px;
+margin-top:50px;
+font-size:18px;
+}
+
+</style>
+
+<script>
+
+function validateForm(){
+
+alert("🎉 Registration Submitted Successfully!");
+
+return true;
+
+}
+
+</script>
+
+</head>
+
+<body>
+
+<nav>
+<a href="index.html">🏠 Home</a>
+<a href="services.html">🩺 Services</a>
+<a href="about.html">ℹ️ About</a>
+<a href="registration.html">📝 Registration</a>
+<a href="contact.html">📞 Contact</a>
+</nav>
+
+<div class="container">
+
+<h1 class="page-title">📝 Patient Registration</h1>
+
+<p class="subtitle">
+Register now to access laboratory test booking and healthcare services.
+</p>
+
+<div class="form-container">
+
+<div class="form-header">
+<h2>👨‍⚕️ Registration Form</h2>
+<p>Please fill in all required details carefully.</p>
+</div>
+
+<form onsubmit="return validateForm()">
+
+<label>👤 Full Name</label>
+<input
+type="text"
+required
+minlength="3"
+maxlength="50"
+pattern="[A-Za-z ]{3,50}"
+placeholder="Enter Full Name">
+
+<label>📧 Email Address</label>
+<input
+type="email"
+required
+placeholder="Enter Email Address">
+
+<label>📱 Phone Number</label>
+<input
+type="tel"
+required
+pattern="[0-9]{10}"
+placeholder="Enter 10 Digit Mobile Number">
+
+<label>🔒 Password</label>
+<input
+type="password"
+required
+minlength="8"
+placeholder="Minimum 8 Characters">
+
+<label>⚧ Gender</label>
+<select required>
+<option value="">Select Gender</option>
+<option>Male</option>
+<option>Female</option>
+<option>Other</option>
+</select>
+
+<label>🎂 Date of Birth</label>
+<input
+type="date"
+required>
+
+<label>🏠 Address</label>
+<textarea
+rows="5"
+required
+placeholder="Enter Complete Address"></textarea>
+
+<div class="button-group">
+
+<button type="submit" class="submit-btn">
+✅ Submit
+</button>
+
+<button type="reset" class="reset-btn">
+🔄 Reset
+</button>
+
+</div>
+
+</form>
+
+</div>
+
+<div class="info-grid">
+
+<div class="info-card">
+<div class="icon">🧪</div>
+<h3>Accurate Testing</h3>
+<p>Reliable laboratory diagnostics and precise reports.</p>
+</div>
+
+<div class="info-card">
+<div class="icon">🏥</div>
+<h3>Home Collection</h3>
+<p>Convenient sample collection from your doorstep.</p>
+</div>
+
+<div class="info-card">
+<div class="icon">📄</div>
+<h3>Digital Reports</h3>
+<p>Download reports securely anytime and anywhere.</p>
+</div>
+
+<div class="info-card">
+<div class="icon">⏰</div>
+<h3>24/7 Booking</h3>
+<p>Book laboratory tests whenever you need.</p>
+</div>
+
+</div>
+
+</div>
+
+<footer>
+© 2026 Laboratory Test Booking System |
+Designed by Shree Lakshmi Priya A
+</footer>
+
+</body>
+</html>
